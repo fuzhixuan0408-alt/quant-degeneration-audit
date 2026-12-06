@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Single source of truth for ALL numbers in the IJMLC A-form manuscript.
+Single source of truth for ALL numbers in the NCA manuscript.
 Every number quoted in the paper MUST come from this script's output.
-Outputs: 07_manuscript/numbers.json + numbers.md
+Outputs: results/numbers.json + results/numbers.md (relative to repository root).
 """
 import csv, json, glob, os, collections, math
 import numpy as np
