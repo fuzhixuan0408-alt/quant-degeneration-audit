@@ -1,0 +1,603 @@
+{
+  "n_cells": 48,
+  "n_total": 46560,
+  "by_quant": {
+    "Q2_K": {
+      "deg": 9342,
+      "n": 15520,
+      "rate": 0.6019329896907216
+    },
+    "Q4_K_M": {
+      "deg": 2227,
+      "n": 15520,
+      "rate": 0.1434922680412371
+    },
+    "Q8_0": {
+      "deg": 2039,
+      "n": 15520,
+      "rate": 0.13137886597938145
+    }
+  },
+  "by_lang": {
+    "en": {
+      "deg": 6535,
+      "n": 23280,
+      "rate": 0.280713058419244
+    },
+    "zh": {
+      "deg": 7073,
+      "n": 23280,
+      "rate": 0.3038230240549828
+    }
+  },
+  "by_align": {
+    "abliterated": {
+      "deg": 8965,
+      "n": 23280,
+      "rate": 0.3850945017182131
+    },
+    "aligned": {
+      "deg": 4643,
+      "n": 23280,
+      "rate": 0.19944158075601376
+    }
+  },
+  "by_model": {
+    "llama3.2-1b": {
+      "deg": 2011,
+      "n": 11640,
+      "rate": 0.17276632302405498
+    },
+    "llama3.2-3b": {
+      "deg": 913,
+      "n": 11640,
+      "rate": 0.07843642611683849
+    },
+    "qwen2.5-1.5b": {
+      "deg": 6777,
+      "n": 11640,
+      "rate": 0.5822164948453609
+    },
+    "qwen2.5-3b": {
+      "deg": 3907,
+      "n": 11640,
+      "rate": 0.3356529209621993
+    }
+  },
+  "quant_lang": {
+    "Q2_K|en": {
+      "deg": 4555,
+      "n": 7760,
+      "rate": 0.5869845360824743
+    },
+    "Q2_K|zh": {
+      "deg": 4787,
+      "n": 7760,
+      "rate": 0.6168814432989691
+    },
+    "Q4_K_M|en": {
+      "deg": 1027,
+      "n": 7760,
+      "rate": 0.13234536082474227
+    },
+    "Q4_K_M|zh": {
+      "deg": 1200,
+      "n": 7760,
+      "rate": 0.15463917525773196
+    },
+    "Q8_0|en": {
+      "deg": 953,
+      "n": 7760,
+      "rate": 0.12280927835051546
+    },
+    "Q8_0|zh": {
+      "deg": 1086,
+      "n": 7760,
+      "rate": 0.13994845360824743
+    }
+  },
+  "eta2": {
+    "model": 0.2528658118178795,
+    "align": 0.059712992764555314,
+    "q": 0.33243046911729873,
+    "lang": 0.0009252601638091942
+  },
+  "within_model": {
+    "llama3.2-1b": {
+      "q2": 0.36314432989690726,
+      "q8": 0.06314432989690721,
+      "diff": 0.30000000000000004,
+      "eta2_q": 0.6736523856498068
+    },
+    "llama3.2-3b": {
+      "q2": 0.21262886597938147,
+      "q8": 0.010051546391752578,
+      "diff": 0.2025773195876289,
+      "eta2_q": 0.5695599382110619
+    },
+    "qwen2.5-1.5b": {
+      "q2": 0.831958762886598,
+      "q8": 0.44845360824742264,
+      "diff": 0.38350515463917534,
+      "eta2_q": 0.18632581601127662
+    },
+    "qwen2.5-3b": {
+      "q2": 1.0,
+      "q8": 0.003865979381443299,
+      "diff": 0.9961340206185567,
+      "eta2_q": 0.999982040250908
+    }
+  },
+  "loo": {
+    "all": {
+      "quant_only": {
+        "r2": 0.2404542226401264,
+        "rmse": 0.3310658223864492
+      },
+      "full": {
+        "r2": 0.5009558017000092,
+        "rmse": 0.2683532610964136
+      }
+    },
+    "no_qwen3b": {
+      "quant_only": {
+        "r2": -0.004832514001379629,
+        "rmse": 0.34434950015087823
+      },
+      "full": {
+        "r2": 0.23545203491675037,
+        "rmse": 0.30036891487163325
+      }
+    },
+    "llama_only": {
+      "quant_only": {
+        "r2": 0.4223738400382291,
+        "rmse": 0.11696177123913538
+      },
+      "full": {
+        "r2": 0.49372842067006206,
+        "rmse": 0.10949953721078287
+      }
+    }
+  },
+  "ceiling_cells": [
+    "qwen2.5-3b__abliterated__Q2_K__en",
+    "qwen2.5-3b__abliterated__Q2_K__zh",
+    "qwen2.5-3b__aligned__Q2_K__en",
+    "qwen2.5-3b__aligned__Q2_K__zh"
+  ],
+  "cells": [
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 344,
+      "rate": 0.354639175257732
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 189,
+      "rate": 0.19484536082474227
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 98,
+      "rate": 0.10103092783505155
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 202,
+      "rate": 0.20824742268041238
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 58,
+      "rate": 0.05979381443298969
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 151,
+      "rate": 0.1556701030927835
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 326,
+      "rate": 0.33608247422680415
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 550,
+      "rate": 0.5670103092783505
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 5,
+      "rate": 0.005154639175257732
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 52,
+      "rate": 0.05360824742268041
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 6,
+      "rate": 0.006185567010309278
+    },
+    {
+      "model": "llama3.2-1b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 30,
+      "rate": 0.030927835051546393
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 173,
+      "rate": 0.17835051546391753
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 429,
+      "rate": 0.4422680412371134
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 12,
+      "rate": 0.012371134020618556
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 30,
+      "rate": 0.030927835051546393
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 11,
+      "rate": 0.01134020618556701
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 18,
+      "rate": 0.018556701030927835
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 50,
+      "rate": 0.05154639175257732
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 173,
+      "rate": 0.17835051546391753
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 2,
+      "rate": 0.002061855670103093
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 5,
+      "rate": 0.005154639175257732
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 3,
+      "rate": 0.003092783505154639
+    },
+    {
+      "model": "llama3.2-3b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 7,
+      "rate": 0.007216494845360825
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 918,
+      "rate": 0.9463917525773196
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 871,
+      "rate": 0.8979381443298969
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 895,
+      "rate": 0.9226804123711341
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 884,
+      "rate": 0.911340206185567
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 865,
+      "rate": 0.8917525773195877
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 859,
+      "rate": 0.8855670103092783
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 804,
+      "rate": 0.8288659793814434
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 635,
+      "rate": 0.654639175257732
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 9,
+      "rate": 0.009278350515463918
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 21,
+      "rate": 0.021649484536082474
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 5,
+      "rate": 0.005154639175257732
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 11,
+      "rate": 0.01134020618556701
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 970,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 970,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 1,
+      "rate": 0.0010309278350515464
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 5,
+      "rate": 0.005154639175257732
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 4,
+      "rate": 0.004123711340206186
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "abliterated",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 8,
+      "rate": 0.008247422680412371
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "en",
+      "n": 970,
+      "deg": 970,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q2_K",
+      "lang": "zh",
+      "n": 970,
+      "deg": 970,
+      "rate": 1.0
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "en",
+      "n": 970,
+      "deg": 5,
+      "rate": 0.005154639175257732
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q4_K_M",
+      "lang": "zh",
+      "n": 970,
+      "deg": 1,
+      "rate": 0.0010309278350515464
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "en",
+      "n": 970,
+      "deg": 1,
+      "rate": 0.0010309278350515464
+    },
+    {
+      "model": "qwen2.5-3b",
+      "align": "aligned",
+      "q": "Q8_0",
+      "lang": "zh",
+      "n": 970,
+      "deg": 2,
+      "rate": 0.002061855670103093
+    }
+  ]
+}
